@@ -1,1 +1,1 @@
-Welcome to the cagribolat.github.io wiki!
+Eskiden buralar hep dutluktu.
